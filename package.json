@@ -45,9 +45,9 @@
     "bugs": "https://github.com/daniel-whymark/the-organised-explorer-theme/issues",
     "contributors": "https://github.com/daniel-whymark/the-organised-explorer-theme/graphs/contributors",
     "devDependencies": {
-        "@tryghost/release-utils": "0.10.1",
+        "@tryghost/release-utils": "0.10.2",
         "@tryghost/theme-translations": "0.0.22",
-        "autoprefixer": "10.6.2",
+        "autoprefixer": "10.7.1",
         "beeper": "2.1.0",
         "cssnano": "10.1.1",
         "gscan": "6.8.0",
